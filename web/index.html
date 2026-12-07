@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="stylesheet" href="vehicle.css?v=2">
+</head>
+<body>
+    <div id="hud" class="hud hidden">
+        <div id="location" class="glass location hidden">
+            <span id="direction" class="direction"></span>
+            <span class="divider"></span>
+            <div class="place">
+                <span id="street" class="street"></span>
+                <span id="zone" class="zone"></span>
+            </div>
+        </div>
+
+        <div id="map-ring" class="map-ring"></div>
+
+        <div id="dock" class="dock"></div>
+
+        <div id="vehicle" class="vehicle hidden">
+            <div class="gauge">
+                <svg class="dial" viewBox="0 0 160 160">
+                    <circle class="face" cx="80" cy="80" r="76"></circle>
+                    <path id="redline" class="redline"></path>
+                    <g id="ticks"></g>
+                </svg>
+                <div id="needle" class="needle"></div>
+                <div class="hub"></div>
+                <div class="center">
+                    <span id="gear" class="gear">N</span>
+                    <span class="speed"><b id="speed">0</b> <small id="unit"></small></span>
+                </div>
+            </div>
+            <div class="vehicle-row">
+                <div id="fuel-wrap" class="fuel">
+                    <div class="fuel-head">
+                        <svg viewBox="0 0 24 24"><path d="M4 3h10v18H4zM6 5v5h6V5zM15 8l3 3v7a1 1 0 0 0 2 0v-8l-3-3-1 1z"/></svg>
+                        <span id="fuel-value"></span>
+                    </div>
+                    <div class="line"><div id="fuel-bar"></div></div>
+                </div>
+                <div id="seatbelt" class="indicator">
+                    <svg viewBox="0 0 24 24"><path d="M12 2a2.2 2.2 0 1 1 0 4.4A2.2 2.2 0 0 1 12 2zM8 8h8l-1.2 14h-2.1L12 16l-.7 6H9.2zM7 9l10 8-1 1.4-10-8z"/></svg>
+                </div>
+                <div id="engine" class="indicator">
+                    <svg viewBox="0 0 24 24"><path d="M3 9h3l2-2h6l2 2h3v3h2v-2h1v6h-1v-2h-2v3h-3l-2 2H8l-2-2H3z"/></svg>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="status.js?v=2"></script>
+    <script src="gauge.js?v=2"></script>
+    <script src="app.js?v=2"></script>
+</body>
+</html>
